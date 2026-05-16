@@ -15,8 +15,9 @@
 ### u64
 ### u128
 ## Float
+### float
 ### f32
-### f64 -> float
+### f64
 ## Boolean
 ## String
 # Compounds
