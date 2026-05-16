@@ -1,1 +1,0 @@
-# The Good Programming Language
